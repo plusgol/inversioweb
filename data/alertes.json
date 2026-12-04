@@ -1,6 +1,14 @@
 {
-  "updated": "2026-11-30T19:58:20.515Z",
+  "updated": "2026-12-04T15:44:47.081Z",
   "alerts": [
+    {
+      "ticker": "ASML",
+      "kind": "price",
+      "title": "ASML cau -3.12%",
+      "body": "ASML Holding (ASML): 1224.4 -3.12% al dia. Volum 0.62× la mitjana diària. Avís automàtic, no és consell financer.",
+      "time": "2026-12-04T15:44:34.563Z",
+      "pct": -3.12
+    },
     {
       "ticker": "BYD",
       "kind": "price",
