@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-09T22:06:32.719Z",
+  "updated": "2026-12-10T23:45:42.515Z",
   "alerts": [
+    {
+      "ticker": "PL",
+      "kind": "price",
+      "title": "PL puja 4.57%",
+      "body": "Planet Labs PBC (PL): 12.36 +4.57% al dia. Volum 5.02× la mitjana diària. Avís automàtic, no és consell financer.",
+      "time": "2026-12-10T23:45:32.833Z",
+      "pct": 4.57
+    },
     {
       "ticker": "PL",
       "kind": "price",
