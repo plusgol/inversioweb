@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T17:49:10.891Z",
+  "updated": "2026-12-16T23:36:09.090Z",
   "alerts": [
+    {
+      "ticker": "CABK",
+      "kind": "price",
+      "title": "CABK cau -4.12%",
+      "body": "CaixaBank (CABK): 10.345 -4.12% al dia. Volum 1.52× la mitjana diària. Avís automàtic, no és consell financer.",
+      "time": "2026-12-16T23:36:06.339Z",
+      "pct": -4.12
+    },
+    {
+      "ticker": "BBVA",
+      "kind": "price",
+      "title": "BBVA cau -3.65%",
+      "body": "BBVA (BBVA): 20.34 -3.65% al dia. Volum 2.02× la mitjana diària. Avís automàtic, no és consell financer.",
+      "time": "2026-12-16T23:36:08.258Z",
+      "pct": -3.65
+    },
     {
       "ticker": "BYD",
       "kind": "price",
