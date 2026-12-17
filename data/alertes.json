@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-16T23:36:09.090Z",
+  "updated": "2026-12-17T13:59:12.226Z",
   "alerts": [
+    {
+      "ticker": "QDVE",
+      "kind": "price",
+      "title": "QDVE puja 3.56%",
+      "body": "S&P 500 Info Tech ETF (QDVE): 40.735 +3.56% al dia. Volum 0.32× la mitjana diària. Avís automàtic, no és consell financer.",
+      "time": "2026-12-17T13:58:58.266Z",
+      "pct": 3.56
+    },
+    {
+      "ticker": "ASML",
+      "kind": "price",
+      "title": "ASML puja 4.62%",
+      "body": "ASML Holding (ASML): 1282.6 +4.62% al dia. Volum 0.32× la mitjana diària. Avís automàtic, no és consell financer.",
+      "time": "2026-12-17T13:58:59.227Z",
+      "pct": 4.62
+    },
+    {
+      "ticker": "META",
+      "kind": "price",
+      "title": "META puja 3.07%",
+      "body": "Meta Platforms (META): 677.91 +3.07% al dia. Volum 0.87× la mitjana diària. Avís automàtic, no és consell financer.",
+      "time": "2026-12-17T13:59:03.044Z",
+      "pct": 3.07
+    },
+    {
+      "ticker": "CAT",
+      "kind": "price",
+      "title": "CAT puja 3.05%",
+      "body": "Caterpillar (CAT): 544.63 +3.05% al dia. Volum 1.16× la mitjana diària. Avís automàtic, no és consell financer.",
+      "time": "2026-12-17T13:59:05.854Z",
+      "pct": 3.05
+    },
+    {
+      "ticker": "NBIS",
+      "kind": "price",
+      "title": "NBIS puja 9.15%",
+      "body": "Nebius Group (NBIS): 93.4 +9.15% al dia. Volum 0.90× la mitjana diària. Avís automàtic, no és consell financer.",
+      "time": "2026-12-17T13:59:06.785Z",
+      "pct": 9.15
+    },
     {
       "ticker": "CABK",
       "kind": "price",
