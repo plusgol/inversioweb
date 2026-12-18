@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T22:40:15.857Z",
+  "updated": "2026-12-18T22:16:18.005Z",
   "alerts": [
+    {
+      "ticker": "PL",
+      "kind": "price",
+      "title": "PL puja 7.65%",
+      "body": "Planet Labs PBC (PL): 13.23 +7.65% al dia. Volum 1.70× la mitjana diària. Avís automàtic, no és consell financer.",
+      "time": "2026-12-18T22:16:08.774Z",
+      "pct": 7.65
+    },
+    {
+      "ticker": "CASY",
+      "kind": "price",
+      "title": "CASY puja 3.02%",
+      "body": "Casey's General Stores (CASY): 775.7 +3.02% al dia. Volum 1.90× la mitjana diària. Avís automàtic, no és consell financer.",
+      "time": "2026-12-18T22:16:11.209Z",
+      "pct": 3.02
+    },
     {
       "ticker": "SPCX",
       "kind": "news",
