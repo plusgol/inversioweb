@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-18T22:16:18.005Z",
+  "updated": "2026-12-21T16:39:46.923Z",
   "alerts": [
+    {
+      "ticker": "BBVA",
+      "kind": "news",
+      "title": "Notícia: BBVA · BBVA",
+      "body": "BBVA buyback tranche reaches 75.48% of its cap - Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUhTRl96Q1ZFaVVsWnpTTFdxaHBDaG5tNkw0UktEM19GVUdleEVZcUFtSVVHQUxwNHd4dU9SaVl1S0lKMFRSSDFMenBoTEJmeVEwWmRBNHJRMzdWNDBZOWJkR1lfYW5MWktiMU5XUTlvQ001d1ZKMVRzLURWVW90LVBYLVlfZVYwbl8xRmRiZlFoM1JiekxOOWk3MA?oc=5",
+      "time": "2026-12-21T16:39:46.523Z"
+    },
     {
       "ticker": "PL",
       "kind": "price",
