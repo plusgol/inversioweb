@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-21T16:39:46.923Z",
+  "updated": "2026-12-22T14:48:33.617Z",
   "alerts": [
+    {
+      "ticker": "CAT",
+      "kind": "news",
+      "title": "Notícia: CAT · Caterpillar",
+      "body": "Caterpillar’s AI-driven rally nearly evaporates as data center spending concerns mount (CAT) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNGNUSUtCZmdxTy12V2xIc3lPZHJTQU5MMmU0OWpCaGFKaUhYbWlyZzY3M2dpS2RZdzdVdmswNG1CQVRjY2JLZldpdlFwamw0dnI0Z0VwR2gxNjJ2YVRuNE9fQlQwaEdyMkxXWElfM1NIaUNiLXk2UzNEU0FJUXcySnFaal9jOUtFX1NLbVlwUFpPWTV3YXlWZS1TbHIzamJwc2IySkY1VXVwMEpZWjZZejZsYzVaYjhsZGV1TEMzVEoyQQ?oc=5",
+      "time": "2026-12-22T14:48:28.047Z"
+    },
     {
       "ticker": "BBVA",
       "kind": "news",
